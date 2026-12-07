@@ -4,7 +4,7 @@ title: "Alur Belajar — AI for Visualization & Presentation"
 
 # AI for Visualization & Presentation
 
-**Durasi:** lebih dari 4 jam (K-V01 sekitar 50 menit, K-V02 sekitar 40 menit, S-V02 sekitar 145 menit, P-V02 sekitar 15 menit; S-V01 dan P-V01 menunggu **[TODO – Tim 09]**) · **Tingkat:** pemula (S1) · **Status:** DRAFT · **Penyusun:** ketua Tim 09 dan Tim 10
+**Durasi:** lebih dari 4 jam (K-V01 sekitar 50 menit, S-V01 sekitar 20 menit, P-V01 sekitar 15 menit, K-V02 sekitar 40 menit, S-V02 sekitar 145 menit, P-V02 sekitar 15 menit) · **Tingkat:** pemula (S1) · **Status:** DRAFT · **Penyusun:** ketua Tim 09 dan Tim 10
 
 ## Sasaran kompetensi
 
@@ -44,8 +44,8 @@ Jika ada angka yang tidak cocok atau pembaca salah menangkap pesan, kembali ke t
 | Urutan | Artefak | Fungsi dalam alur | Perkiraan waktu |
 | --- | --- | --- | --- |
 | 1 | [K-V01 — Prinsip komunikasi visual ilmiah](../topics/05-visualization-presentation/01-knowledge/05-01-01-k-v01.qmd) | Prinsip dan daftar periksa visual yang jujur | 30 menit baca + 20 menit latihan |
-| 2 | [S-V01 — Diagram konsep dan grafik yang benar](../topics/05-visualization-presentation/02-skills/05-02-01-s-v01.qmd) | Memilih jenis grafik, menjaga sumbu dan skala | **[TODO – Sarah]** |
-| 3 | [P-V01 — Scientific Visual Designer](../topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd) | Meminta alternatif visual dari AI tanpa menambah angka | **[TODO – Kafka]** |
+| 2 | [S-V01 — Diagram konsep dan grafik yang benar](../topics/05-visualization-presentation/02-skills/05-02-01-s-v01.qmd) | Memilih jenis grafik, menjaga sumbu dan skala | Sekitar 20 menit |
+| 3 | [P-V01 — Scientific Visual Designer](../topics/05-visualization-presentation/03-ai-prompts/05-03-01-p-v01.qmd) | Meminta alternatif visual dari AI tanpa menambah angka | Sekitar 15 menit |
 | 4 | [C-V01 — Paper menjadi infografik dan presentasi akurat](../topics/05-visualization-presentation/04-case-studies/05-04-01-c-v01.qmd), bagian infografik | Contoh lengkap dari paper ke infografik | Dibaca sebagai contoh |
 | 5 | [K-V02 — Presentasi akademik, storytelling, dan TAIDA](../topics/05-visualization-presentation/01-knowledge/05-01-02-k-v02.qmd) | Menyusun alur cerita presentasi dengan TAIDA | 25 menit baca + 15 menit latihan |
 | 6 | [S-V02 — Presentasi akademik lima menit](../topics/05-visualization-presentation/02-skills/05-02-02-s-v02.qmd) | Menyusun slide dan naskah hingga durasi ≤ 5:00 | Sekitar 145 menit |
@@ -73,7 +73,10 @@ Umpan balik bisa disampaikan lewat Issue di repositori kelas dengan templat **La
 - K-V01 sudah dibaca dan dikerjakan oleh satu penguji di luar Tim 09 dan 10 (U01, 6 Desember 2026); waktu bacanya sesuai perkiraan 30 menit.
 - C-V01 sudah menjalankan bagian infografik dengan paper Freeman dkk. (2014); 12 angka dicocokkan ke paper.
 - P-V01 v0.2 sudah diuji pada empat skenario (normal, kurang lengkap, menyesatkan, dan paper contoh).
+- P-V01 v0.2 dicoba Azka (7 Desember 2026, Claude) dengan masukan paper contoh C-V01 sampai menghasilkan rancangan visual dan tabel verifikasi. Dua tahap jawaban AI selesai dalam sekitar 3 menit; perkiraan 15 menit sudah termasuk waktu mengisi masukan dan membaca keluaran. AI tidak menambah angka di luar paper dan mengingatkan definisi "gagal" (nilai D, F, atau mundur) yang belum ada di masukan.
+- S-V01 sudah diuji dua pengguna di luar Tim 09 dan 10 (U01 dan U02, 6 Desember 2026) dengan data BPS; keduanya lulus rubrik (5/5 dan 4/5) dan membuat satu grafik dalam 16–19 menit.
 - S-V02 sudah direview Tim 11 ([PR #26](https://github.com/azral1962/kipp-triune-academic-commons/pull/26)) dan diuji dua pengguna di luar Tim 10 (Langkah 1–9 selesai dengan durasi presentasi akhir ≤ 5:00).
 - P-V02 v0.1 sudah diuji pada tiga skenario (T1–T3 menggunakan Gemini Neon, 6 Desember 2026) dengan data kasus C-V01.
-- **[TODO]** uji seluruh alur oleh minimal dua pengguna di luar Tim 09 dan 10, beserta bagian yang membingungkan, revisi, dan batasannya.
-- **[TODO]** uji seluruh alur oleh minimal dua pengguna di luar Tim 09 dan 10, beserta bagian yang membingungkan, revisi, dan batasannya.
+- Bagian infografik dari alur ini diuji dua pengguna di luar Tim 09 dan 10 lewat skenario T4 Agent Package (U01 dan U02, 6 Desember 2026). Keduanya menyelesaikan satu infografik dengan angka yang cocok dengan paper, dalam 50 dan 55 menit. Yang membingungkan: memilih jenis grafik, memeriksa label tahun dan sumbu, serta membedakan effect size dari perkiraan penulis. Saran mereka dicatat untuk revisi P-V01 di spesifikasi Agent Package.
+- Infografik C-V01 diuji ke dua pembaca yang sama (uji pembaca lima pertanyaan); keduanya menjawab benar 5 dari 5.
+- Batasan: bagian presentasi (urutan 5–8) belum diuji pengguna sebagai satu alur, kedua penguji berasal dari prodi dan angkatan yang sama, dan U02 memakai paper yang sama dengan C-V01.
