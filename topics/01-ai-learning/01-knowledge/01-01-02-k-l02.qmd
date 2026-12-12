@@ -1,6 +1,7 @@
 ---
 title: "Metakognisi, belajar aktif, dan uji pemahaman"
 author: "Muhammad Orkhan"
+nim: "18225091"
 id: "K-L02"
 index_code: "01.01.02"
 type: "knowledge"
@@ -21,9 +22,15 @@ Modul ini untuk mahasiswa tahun 1–2 yang sudah bisa membaca pecahan dan persen
 
 Setelah mencoba modul ini, mahasiswa dapat membedakan dua arah peluang bersyarat, menjelaskan kelompok yang menjadi penyebut, dan memilih bagian yang perlu dipelajari ulang berdasarkan jawaban dan tingkat keyakinannya.
 
+**Pilih titik mulai.** Jika simbol peluang masih asing, gambar dua kotak untuk komponen yang ditandai dan yang tidak ditandai. Tempatkan setiap komponen sekali. Jika sudah lancar memakai Bayes, tutup contoh dan kerjakan soal 2 dahulu. Dalam kedua jalur, tulis satu kalimat yang menjelaskan siapa yang boleh terpilih.
+
+**Ukuran keberhasilan.** Dalam 15 menit, capai 4/4 pada dua soal tanpa melihat kunci. Simpan satu catatan berisi jawaban awal, keyakinan, alasan, koreksi dan langkah berikutnya. Untuk sesi kelas, tambah lima menit untuk menguji klaim chatbot.
+
 ## Masalah dan relevansi
 
 Saat belajar sendiri, rumus Bayes bisa terasa familiar setelah dibaca berulang kali. Kalau kuis buatan sendiri atau dari AI hanya meminta rumus dan angka akhir, mahasiswa bisa melewatkan kesalahan yang sama: memakai kelompok yang keliru sebagai penyebut. Menuliskan alasan sebelum melihat kunci membantu menunjukkan di mana penalarannya meleset.
+
+Dalam [wawancara Tim 01–02](../04-case-studies/01-04-01-c-l01.qmd), calon pengguna meminta contoh konkret dan cenderung membaca persentase sistem sebagai peluang kejadian. Karena itu, mulailah dengan pertanyaan “Siapa yang bisa terambil?” sebelum menentukan pecahan.
 
 ## Konsep inti
 
@@ -62,6 +69,8 @@ Anggap ada 100 komponen. Sebanyak 10 komponen cacat. Alat inspeksi menandai 80% 
 4. **Cari letak kesalahan.** Jika jawaban awalmu 80%, periksa kelompok pembandingnya. Angka 80% memakai 10 komponen cacat sebagai penyebut dan menjawab $P(T\mid C)$. Untuk pertanyaan awal, lingkari kolom *Ditandai* lalu hitung kembali bagian yang cacat.
 
 ### Periksa alasan sebelum melanjutkan
+
+**Contoh catatan sintetis.** Sebelum memeriksa, “Saya yakin tinggi, 8/10 karena alat menemukan delapan yang cacat.” Setelah memeriksa, “Saya tadi memilih dari semua yang cacat. Undian sebenarnya hanya dari 8 cacat dan 18 baik yang ditandai. Saya ubah menjadi 8/26 dan akan menuliskan syarat sebelum menghitung.” Jawaban angka saja belum cukup untuk memastikan penyebab kekeliruan.
 
 Tutup tabel. Tulis ulang kalimat “Dari … yang ditandai, … cacat”. Ganti syaratnya menjadi “jika **tidak** ditandai”. Lingkari kelompok baru, hitung, lalu buka petunjuk yang sesuai.
 
@@ -103,7 +112,7 @@ Beri 1 poin per jawaban hitungan yang benar dan 1 poin per alasan yang benar (ma
 <details>
 <summary>Bandingkan setelah menulis</summary>
 
-Angka 80% menyatakan peluang ditandai jika cacat. Enam belas komponen baik ikut ditandai, sehingga hanya 16 dari 32 yang ditandai itu cacat. Jika koreksimu hanya menyebut 50%, tambahkan alasan mengapa penyebutnya 32. Kritik ini formatif dan terpisah dari skor 4 poin.
+Angka 80% menyatakan peluang ditandai jika cacat. Enam belas komponen baik ikut ditandai, sehingga hanya 16 dari 32 yang ditandai itu cacat. Jika koreksimu hanya menyebut 50%, tambahkan alasan mengapa penyebutnya 32. Periksa dua hal secara terpisah. Apakah arah 80% sudah benar? Apakah 16 tanda keliru masuk penyebut? Jika hanya satu terpenuhi, tulis ulang kalimat yang belum lengkap. Kritik ini formatif dan terpisah dari skor 4 poin.
 
 </details>
 

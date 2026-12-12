@@ -1,12 +1,26 @@
 # K-L02 | Bukti pembelajaran dan protokol uji
 
-Muhammad Orkhan · Tim 02 · [Modul](../topics/01-ai-learning/01-knowledge/01-01-02-k-l02.qmd) · [Deck publik](https://vescentongit.github.io/kipp-students/portfolio/UAS/deck-k-l02.html) · [Sumber slide](https://github.com/vescentongit/kipp-students/blob/597e7878464dfec0cddf6fa46582419f2897453d/portfolio/UAS/deck-k-l02.qmd) · [Sumber paper](https://github.com/vescentongit/kipp-students/blob/597e7878464dfec0cddf6fa46582419f2897453d/portfolio/UAS/paper-k-l02.qmd)
+Muhammad Orkhan · 18225091 · vescentongit · Tim 02 · [Modul](../topics/01-ai-learning/01-knowledge/01-01-02-k-l02.qmd) · [Deck publik sebelum revisi lokal](https://vescentongit.github.io/kipp-students/portfolio/UAS/deck-k-l02.html) · [Sumber deck lama](https://github.com/vescentongit/kipp-students/blob/597e7878464dfec0cddf6fa46582419f2897453d/portfolio/UAS/deck-k-l02.qmd) · [Sumber paper](https://github.com/vescentongit/kipp-students/blob/597e7878464dfec0cddf6fa46582419f2897453d/portfolio/UAS/paper-k-l02.qmd)
+
+## Dari wawancara ke keputusan desain
+
+Persona gabungan dari [ringkasan R01–R03, 6 Desember](https://github.com/azral1962/kipp-triune-academic-commons/blob/2c7ec02b197aed5cd8f33539a2b49ed754b1fbe5/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd#L49-L55) menggambarkan mahasiswa yang belum belajar probabilitas formal di perkuliahan, membutuhkan contoh konkret dan cenderung menafsirkan persentase sistem sebagai peluang kejadian. Tirta, Athaillah dan Rosianna melakukan wawancara. Kemampuan membaca pecahan adalah prasyarat modul. Jalur bagi mahasiswa yang sudah hafal rumus adalah pilihan desain tambahan. Jangan menyamakan kode responden wawancara dengan kode peserta uji.
+
+| Kebutuhan dan asal | Keputusan | Alasan | Cara memeriksa |
+|---|---|---|---|
+| Contoh konkret, R01–R03 | Kotak pilihan sebelum notasi | Syarat membatasi siapa yang mungkin terambil | Minta pemula menunjuk 8 dan 18 tanpa rumus |
+| Menafsirkan persentase alat, R01–R03 | Pasangkan 8/10 dengan 8/26 | Pembilang sama dapat menutupi pembalikan syarat | Minta pertanyaan yang cocok untuk setiap pecahan |
+| Mendeteksi hafalan, hipotesis desain | Pembaca lancar mulai dari soal 2 | Prevalensi berubah saat kemampuan alat tetap | Jelaskan 16/(16+16) tanpa melihat contoh |
+| Mengkritik chatbot, S4 pada C-L01 | Pisahkan arah peluang dan hitungan tanda keliru | Angka akhir benar bisa berasal dari salinan | Tes butir 2 harus memperoleh 2/2 |
+| Waktu sempit, catatan U01 dan U03 | Pisahkan latihan 15 menit dan kritik 5 menit | Kekurangan waktu bisa tampak seperti kesalahan konsep | Catat menit aktual dan jawaban kosong karena waktu |
 
 ## Manfaat dan batas bukti untuk paper TAIDA (Desire)
 
-Pilih K-L02 saat kamu bisa mengikuti contoh Bayes tetapi bingung menentukan penyebut pada soal baru. Dalam latihan 15 menit, kamu menghasilkan satu catatan kesalahan yang bisa diperiksa teman. Jawaban 8/10 dan 8/100 sama-sama keliru, tetapi langkah perbaikannya berbeda. Untuk 8/10, balik pertanyaannya. Untuk 8/100, keluarkan 74 komponen yang tidak ditandai. Keduanya menyisakan 8 dari 26. Kamu bisa menguji alasanmu tanpa akun AI dengan mengganti syarat menjadi “tidak ditandai”.
+Pilih K-L02 saat kamu bisa mengikuti contoh Bayes tetapi bingung menentukan penyebut pada soal baru. Dalam latihan 15 menit, kamu menghasilkan satu catatan kesalahan yang bisa diperiksa teman. Jawaban 8/10 dan 8/100 sama-sama keliru, tetapi langkah perbaikannya berbeda. Untuk 8/10, ganti kelompok acuan dari semua yang cacat menjadi semua yang ditandai. Untuk 8/100, keluarkan 74 komponen yang tidak ditandai. Kedua cara menghasilkan 8 dari 26. Kamu bisa menguji alasanmu tanpa akun AI dengan mengganti syarat menjadi “tidak ditandai”.
 
 Pada 6 Desember 2026, skor empat peserta luar tim dalam [uji alur ringkas C-L01, tabel U01–U04](https://github.com/azral1962/kipp-triune-academic-commons/blob/2c7ec02b197aed5cd8f33539a2b49ed754b1fbe5/topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd#proses-pengujian-dan-data) naik dari rata-rata 3 menjadi 7,5/10. Dua peserta memenuhi semua kriteria. Skor akhir kritik chatbot hanya 1, 1, 0, 1 dari maksimum 2. Waktu yang sempit dapat memengaruhi hasil. Menyalin koreksi AI juga bisa menyamarkan kekeliruan. Karena itu, tulis alasan sendiri lalu periksa dengan tabel. Sampel kecil dan beberapa artefak digunakan bersama. Efek tersendiri K-L02 serta daya ingat jangka panjang masih belum diketahui.
+
+**Hitung ulang dari C-L01.** Skor awal (4 + 1 + 2 + 5)/4 = 3 dan akhir (7 + 8 + 6 + 9)/4 = 7,5. U02 dan U04 memenuhi nilai akhir minimal 8, transfer 2/2 dan gain ternormalisasi minimal 0,5. U01 dan U03 mencapai gain 0,5 tetapi belum mencapai ambang akhir dan transfer. Perbedaan formulir, waktu dan latihan berulang juga dapat memengaruhi skor. Data ini mendukung prioritas latihan kritik, tanpa mengisolasi pengaruh K-L02.
 
 ## Uji khusus K-L02 | Belum dijalankan
 
@@ -17,17 +31,11 @@ Gunakan sesi terpisah dari asesmen C-L01. Rekrut minimal dua mahasiswa di luar T
 3. **Tes akhir (5 menit).** Tukar formulir. Kedua tes dikerjakan tanpa modul, teman, AI atau kunci. Kalkulator sederhana boleh pada keduanya. Jangan memberikan petunjuk saat tes.
 4. **Dialog (3 menit).** Tanyakan “Bagaimana kamu memilih penyebut?” dan “Bagian mana yang akan kamu ubah?” Catat parafrasa anonim, konfirmasikan kepada peserta, baru bahas kesalahan. Minta peserta menyebut strategi berikutnya.
 
-### Lembar peserta
+### Bahan pengamat
 
-**A · Surel.** Dari 100 surel, 20 adalah spam. Filter menandai 75% spam dan 25% surel biasa. Chatbot menyatakan bahwa 75% surel yang ditandai adalah spam. Pada kotak masuk lain, 40 dari 100 surel adalah spam dengan kinerja filter yang sama.
+Cetak [lembar A](k-l02-tes-a.md) dan [lembar B](k-l02-tes-b.md) secara terpisah. Bagikan hanya lembar yang sedang dikerjakan. Simpan hasil di luar repositori. Catat persetujuan lisan sebelum mulai. Tanpa persetujuan, hentikan dan jangan simpan data. Minta izin terpisah sebelum memublikasikan ringkasan anonim. Hapus lembar mentah setelah verifikasi sesuai kesepakatan peserta.
 
-**B · Buku.** Dari 100 buku, 40 rusak. Pemindai menandai 50% buku rusak dan 25% buku utuh. Chatbot menyatakan bahwa 50% buku yang ditandai rusak. Di rak lain, 20 dari 100 buku rusak dengan kinerja pemindai yang sama.
-
-Untuk formulir yang diberikan, target berarti spam atau rusak. Catat keyakinan rendah, sedang atau tinggi per butir.
-
-1. Pada kelompok pertama, berapa peluang sebuah benda yang ditandai termasuk target? Tuliskan kelompok pembanding dan rincian anggotanya.
-2. Periksa klaim chatbot. Pertanyaan apa yang dijawab persentase itu? Jelaskan siapa yang terlewat.
-3. Hitung ulang peluang pada kelompok kedua dan jelaskan mengapa hasilnya berubah.
+Sesi berlangsung sekitar 33 menit. Tanpa AI sepanjang sesi, termasuk saat latihan. Pakai hanya klaim simulasi tercetak. Jangan buka dokumen pengamat selama tes. Pada kedua formulir, urutannya sama, yaitu menghitung dari kelompok bertanda, mengkritik arah peluang, lalu mentransfer ke proporsi baru. A naik dari 20% ke 40%, B turun dari 40% ke 20%. Kesetaraan rancangan belum menjamin kesetaraan kesulitan.
 
 <details>
 <summary>Kunci pengamat dan keputusan revisi</summary>
@@ -44,10 +52,23 @@ Target lokal per peserta ialah minimal 5/6 pada tes akhir dengan butir 1 dan 2 p
 
 </details>
 
+### Tindak lanjut yang ditetapkan sebelum uji
+
+- Jika penyebut salah dengan keyakinan tinggi, minta peserta menggambar siapa yang masuk kotak. Bila arahnya terbalik, revisi kalimat syarat. Bila kelompok baik hilang, sorot tanda keliru di tabel.
+- Jika kritik hanya menyebut hasil, pecah instruksi menjadi “Apa arti persentase alat?” dan “Berapa yang ikut ditandai?”. Bila waktu habis, tandai butir kosong dan pisahkan temuan waktu dari diagnosis konsep.
+- Jika transfer gagal meski kritik benar, bandingkan dua tabel dengan kinerja alat sama. Jika seluruh peserta berhasil, pertahankan versi dan uji konteks baru sebelum memperluas klaim.
+- Catat saran yang tidak diterapkan dan alasannya. Pisahkan hasil terbimbing dari hasil mandiri, laporkan peserta yang berhenti secara agregat dan jangan imputasi skor. Pakai versi baru dan peserta baru untuk uji ulang.
+
 ### Lembar pencatatan kosong
+
+Gunakan [CSV kosong](k-l02-hasil.csv) satu baris per tahap per peserta. Catat skor butir 0–2, keyakinan rendah/sedang/tinggi dan menit aktual. Cocokkan kode untuk menghitung selisih akhir dikurangi awal. Simpan umpan balik yang sudah dikonfirmasi pada baris akhir.
 
 | Kode, tanggal, SHA, urutan | Skor tiap butir awal → akhir, selisih total | Keyakinan dan miskonsepsi | Menit, bantuan, kendala | Saran, keputusan dan alasan | Sebelum → sesudah, commit, uji ulang |
 | --- | --- | --- | --- | --- | --- |
+
+### Batas verifikasi
+
+Pemeriksaan teknis memeriksa render dan tautan. Perhitungan ulang kasus sintetis menghasilkan 8/26, 2/74 dan 16/32. Tes A menghasilkan 15/35 lalu 30/45. Tes B menghasilkan 20/35 lalu 10/30. Ini pemeriksaan kunci, bukan data peserta. Hasil uji manusia yang tersedia hanya untuk paket bersama. Kolom hasil khusus K-L02 tetap kosong.
 
 ## Jejak review sampai 12 Desember 2026
 
@@ -57,3 +78,25 @@ Target lokal per peserta ialah minimal 5/6 pada tes akhir dengan butir 1 dan 2 p
 - **Karya bersama.** [#61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61) memuat data C-L01. [Usulan sumber di #63](https://github.com/azral1962/kipp-triune-academic-commons/pull/63#discussion_r4819825286) berasal dari MOorrRRrr dan [diterapkan melalui #71](https://github.com/azral1962/kipp-triune-academic-commons/commit/7db754dc1f8bc8aeb3e3104d97e9fea6dd9f5e18). Penyusun awal Learning Path adalah Rosianna dan Winda.
 
 Codex membantu merancang instrumen dan merangkum bukti. Penulis perlu meninjau draf dan menjalankan uji manusia sesuai [panduan mutu UAS](https://azral1962.github.io/kipp-uas-2026/chapters/04-penjaminan-mutu-dan-etika-ai.html).
+
+## Kontribusi dan keputusan yang bisa diperiksa
+
+| Lokasi | Sebelum dan risiko | Tindak lanjut dan pemeriksaan |
+|---|---|---|
+| [Review awal #23](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#pullrequestreview-6211025180) | Kunci langsung terlihat sehingga jawaban mandiri sulit dibedakan dari salinan | Usulan diterima. Dua bagian lipat dan instruksi penyebut diperiksa kembali pada review kedua di atas. |
+| [Transkrip](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4819898990) dan [tabel hasil](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4819898994) | Tautan relatif pada versi PR membuka templat sehingga klaim sulit dicek | Penulis menambahkan akses langsung melalui #71. Periksa [bukti dan riwayat versi gabungan](https://github.com/azral1962/kipp-triune-academic-commons/blob/2c7ec02b197aed5cd8f33539a2b49ed754b1fbe5/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd#L149-L161). |
+| [Catatan review](https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4819898996) dan review kedua | Audiens tersirat dan riwayat kosong | Usulan diterima agar pembaca dapat menilai relevansi dan atribusi. Versi gabungan memuat target pembaca dan riwayat. |
+| [K-L02 awal](https://github.com/azral1962/kipp-triune-academic-commons/commit/a5cd7f47c4bed7d6d11081ef260370077586d14a) dan [#76](https://github.com/azral1962/kipp-triune-academic-commons/pull/76/files) | Kunci sudah benar tetapi belum membedakan tindak lanjut tiap penyebut | Revisi mandiri 912421b menambah diagnosis, kritik dan tes. Revisi lokal berikutnya memisahkan lembar peserta agar kunci tidak ikut dibagikan. |
+| [Learning Path awal #63](https://github.com/azral1962/kipp-triune-academic-commons/pull/63) dan [selisih #77](https://github.com/azral1962/kipp-triune-academic-commons/pull/77/files) | Penulis awal Rosianna dan Winda. Catatan diagnosis belum menjadi masukan eksplisit untuk latihan berikutnya | Usulan Orkhan 7fdfbc6 membawa catatan dari sesi 1 ke latihan, transfer dan refleksi. Periksa durasi 55 + 60 + 50 = 165 menit. Tidak ada perubahan baru pada berkas bersama dalam putaran ini. |
+
+**Status 12 Desember 2026.** #23, #53, #61 dan #63 sudah digabung. #76 dan #77 ditutup oleh vescentongit tanpa merge dan tanpa alasan tertulis pada diskusi yang diperiksa. Commit lokal 6aece4d menggabungkan kedua usulan untuk validasi. [CI #76](https://github.com/azral1962/kipp-triune-academic-commons/actions/runs/48929346840/job/150487497625) dan [CI #77](https://github.com/azral1962/kipp-triune-academic-commons/actions/runs/48929503694/job/150488012491) gagal pada lima artefak yang juga gagal di upstream a4caeb8. Tidak ada bukti persetujuan revisi susulan.
+
+### Permintaan review lintas tim · draf belum dikirim
+
+Bisakah Anda mencoba soal kedua tanpa membuka kunci, lalu meninjau tiga hal berikut? Sebutkan bagian yang diperiksa dan satu contoh perbaikan bila perlu.
+
+1. Apakah petunjuk 8/10 dan 8/100 membuat Anda memilih langkah berbeda? Apa yang masih ambigu?
+2. Apakah koreksi chatbot yang hanya menyebut 50% layak mendapat nilai penuh? Uji terhadap dua indikator alasan.
+3. Apakah waktu 15 menit cukup untuk latihan inti? Langkah mana yang sebaiknya dipersingkat tanpa membocorkan kunci?
+
+**Pemeriksaan manusia tertunda.** Penulis perlu menghitung ulang secara independen, membuka rujukan, mencocokkan atribusi dan menandai versi yang ditinjau. Untuk setiap tanggapan baru, catat tautan, parafrasa yang dikonfirmasi, keputusan dan alasan, perubahan sebelum/sesudah, SHA serta hasil pemeriksaan ulang. Jangan mencatat persetujuan sebelum reviewer menyatakannya.
