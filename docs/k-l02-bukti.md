@@ -22,7 +22,15 @@ Pada 6 Desember 2026, skor empat peserta luar tim dalam [uji alur ringkas C-L01,
 
 **Hitung ulang dari C-L01.** Skor awal (4 + 1 + 2 + 5)/4 = 3 dan akhir (7 + 8 + 6 + 9)/4 = 7,5. U02 dan U04 memenuhi nilai akhir minimal 8, transfer 2/2 dan gain ternormalisasi minimal 0,5. U01 dan U03 mencapai gain 0,5 tetapi belum mencapai ambang akhir dan transfer. Perbedaan formulir, waktu dan latihan berulang juga dapat memengaruhi skor. Data ini mendukung prioritas latihan kritik, tanpa mengisolasi pengaruh K-L02.
 
-## Uji khusus K-L02 | Belum dijalankan
+## Uji baca dan latihan K-L02 · 12 Desember 2026 {#uji-baca}
+
+Menurut ringkasan Muhammad Orkhan, dua teman di luar Tim 01 dan Tim 02 (Teman A dan Teman B) membaca modul K-L02 dan mengerjakan latihannya. Keduanya menilai modul baik dan mudah dipahami. Ringkasan ini memparafrasakan umpan balik mereka.
+
+**Keputusan penulis.** Saya mempertahankan isi dan urutan latihan karena kedua pembaca dapat mengikuti penjelasan menurut penilaian mereka sendiri dan tidak ada usulan perubahan spesifik yang dilaporkan. Saya belum dapat menyimpulkan apakah keduanya memilih penyebut yang benar atau mampu mengkritik jawaban AI. Untuk memeriksanya, saya perlu membandingkan alasan tertulis mereka pada dua soal yang setara.
+
+**Batas bukti.** Ringkasan tidak memuat jawaban per butir, skor awal dan akhir, waktu, tingkat keyakinan atau penggunaan bantuan. Kedua peserta ini tidak dimasukkan ke perhitungan C-L01 maupun tabel skor A/B.
+
+## Protokol pretest dan posttest K-L02 · Belum ada hasil A/B
 
 Gunakan sesi terpisah dari asesmen C-L01. Rekrut minimal dua mahasiswa di luar Tim 01–02 yang memahami persentase. Minta persetujuan sukarela dan izinkan berhenti kapan saja. Catat kode acak, tanggal dan SHA modul. Jangan simpan identitas atau isi percakapan pribadi. Pengamat memegang kunci dan memberikan satu formulir pada satu waktu.
 
@@ -68,7 +76,7 @@ Gunakan [CSV kosong](k-l02-hasil.csv) satu baris per tahap per peserta. Catat sk
 
 ### Batas verifikasi
 
-Pemeriksaan teknis memeriksa render dan tautan. Perhitungan ulang kasus sintetis menghasilkan 8/26, 2/74 dan 16/32. Tes A menghasilkan 15/35 lalu 30/45. Tes B menghasilkan 20/35 lalu 10/30. Ini pemeriksaan kunci, bukan data peserta. Hasil uji manusia yang tersedia hanya untuk paket bersama. Kolom hasil khusus K-L02 tetap kosong.
+Pemeriksaan teknis memeriksa render dan tautan. Perhitungan ulang kasus sintetis menghasilkan 8/26, 2/74 dan 16/32. Tes A menghasilkan 15/35 lalu 30/45. Tes B menghasilkan 20/35 lalu 10/30. Ini pemeriksaan kunci, bukan data peserta. Skor peserta yang tersedia berasal dari paket bersama C-L01. Uji baca K-L02 menghasilkan umpan balik kualitatif. CSV untuk pengukuran A/B tetap kosong.
 
 ## Jejak review sampai 12 Desember 2026
 
@@ -77,7 +85,7 @@ Pemeriksaan teknis memeriksa render dan tautan. Perhitungan ulang kasus sintetis
 - **K-L02.** [#53](https://github.com/azral1962/kipp-triune-academic-commons/pull/53) diajukan ambreluee untuk modul tulisan Orkhan. Permintaan ke Tim 03 belum mendapat komentar di PR. Revisi mandiri ini menambah diagnosis per penyebut, kritik chatbot dan dua tes pada versi yang sebelumnya hanya memberi latihan dan petunjuk observasi umum. Setelah ada review, tautkan komentar, keputusan beserta alasan, perubahan, SHA dan pemeriksaan ulang.
 - **Karya bersama.** [#61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61) memuat data C-L01. [Usulan sumber di #63](https://github.com/azral1962/kipp-triune-academic-commons/pull/63#discussion_r4819825286) berasal dari MOorrRRrr dan [diterapkan melalui #71](https://github.com/azral1962/kipp-triune-academic-commons/commit/7db754dc1f8bc8aeb3e3104d97e9fea6dd9f5e18). Penyusun awal Learning Path adalah Rosianna dan Winda.
 
-Codex membantu merancang instrumen dan merangkum bukti. Penulis perlu meninjau draf dan menjalankan uji manusia sesuai [panduan mutu UAS](https://azral1962.github.io/kipp-uas-2026/chapters/04-penjaminan-mutu-dan-etika-ai.html).
+Codex membantu merancang instrumen dan merangkum bukti. Penulis perlu meninjau draf dan menjalankan pengukuran A/B sesuai [panduan mutu UAS](https://azral1962.github.io/kipp-uas-2026/chapters/04-penjaminan-mutu-dan-etika-ai.html).
 
 ## Kontribusi dan keputusan yang bisa diperiksa
 

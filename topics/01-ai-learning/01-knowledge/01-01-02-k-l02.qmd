@@ -134,4 +134,6 @@ Codex membantu menyusun draf, contoh, dan latihan. Semua angka inspeksi dibuat u
 
 [PR #53](https://github.com/azral1962/kipp-triune-academic-commons/pull/53) meminta review Tim 03. Sampai 12 Desember 2026 belum ada tanggapan tercatat di PR tersebut. Status tetap **draft**. Review Orkhan atas K-L01 adalah kontribusi terpisah.
 
-Dalam uji alur ringkas [C-L01](../04-case-studies/01-04-01-c-l01.qmd), tidak satu pun dari empat peserta mendapat skor penuh pada kritik chatbot. Karena itu latihan di atas meminta pembaca menunjukkan asal angka yang salah. Dampak perubahan ini masih perlu diuji langsung. Gunakan [dua tes dan lembar observasi](../../../docs/k-l02-bukti.md) sebelum memperbarui klaim hasil.
+Dalam uji alur ringkas [C-L01](../04-case-studies/01-04-01-c-l01.qmd), tidak satu pun dari empat peserta mendapat skor penuh pada kritik chatbot. Karena itu latihan di atas meminta pembaca menunjukkan asal angka yang salah.
+
+Pada 12 Desember 2026, [dua pembaca di luar Tim 01 dan 02](../../../docs/k-l02-bukti.md#uji-baca) membaca K-L02 dan mengerjakan latihan. Keduanya menilai modul baik dan mudah dipahami. Saya mempertahankan latihan karena tidak ada usulan perbaikan spesifik. Untuk menilai perubahan kemampuan menjelaskan penyebut dan mengkritik jawaban AI, masih diperlukan hasil tes awal dan akhir.
