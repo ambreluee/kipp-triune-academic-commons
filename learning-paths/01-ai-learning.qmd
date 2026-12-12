@@ -4,7 +4,7 @@ title: "Alur Belajar — AI for Learning"
 
 # AI for Learning
 
-**Durasi:** ± 2,5–3 jam (3 sesi @ 45–60 menit) · **Tingkat:** Dasar (mahasiswa S1 tahun 1–2, belum pernah belajar probstat) · **Status:** DRAFT
+**Durasi:** 165 menit (55 + 60 + 50 menit) · **Tingkat:** Dasar (mahasiswa S1 tahun 1–2, belum pernah belajar probstat) · **Status:** DRAFT
 
 Alur belajar ini membantu mahasiswa memahami satu konsep sulit dengan AI sebagai **tutor yang bertanya**, bukan pemberi jawaban. Konsep contoh yang dipakai adalah **probabilitas bersyarat dan Teorema Bayes**. Peserta mencoba sendiri dulu, memakai AI saat macet, lalu membuktikan pemahamannya pada soal baru tanpa AI. Alurnya mengikuti siklus PUDAL: **Perceive → Understand → Decide → Act → Learn**.
 
@@ -31,6 +31,8 @@ Kompetensi ini dapat diperiksa teman sebaya melalui lima indikator:
 - Bersedia mengerjakan pre-test dan post-test **tanpa AI** agar peningkatan pemahaman dapat diukur.
 - Tidak perlu kemampuan pemrograman.
 
+**Sesudah pre-test**, perkenalkan notasi pada awal K-L01. Baca $P(A \mid B)$ sebagai “di antara semua B, berapa bagian yang juga A?” Minta peserta menunjuk syarat di sebelah kanan garis. Jika masih tertukar, gunakan kalimat “Dari semua …, berapa yang …?” sebelum menulis simbol di K-L02.
+
 ## TAIDA sebagai perjalanan pengguna
 
 | Tahap | Yang dialami pengguna | Artefak yang menjawab |
@@ -38,7 +40,7 @@ Kompetensi ini dapat diperiksa teman sebaya melalui lima indikator:
 | **Target** | "Saya ingin benar-benar paham, bukan sekadar bisa menyalin jawaban AI." Pengguna menetapkan lima indikator di atas sebagai ukuran berhasil. | Sasaran kompetensi |
 | **Attention** | Pada pre-test, pengguna menjawab soal tes penyakit. Banyak orang mengira peluang sakit setelah hasil positif sama dengan "tes mendeteksi 90% orang sakit", padahal angkanya bisa jauh lebih kecil. | Pre-test (lihat C-L01) |
 | **Interest** | Pengguna memahami **mengapa** salah paham terjadi: kondisi yang tertukar, *base rate* yang diabaikan, dan rasa paham semu ketika AI langsung memberi jawaban. | K-L01, K-L02 |
-| **Desire** | Pengguna mencoba sendiri dengan tabel 2×2, lalu dibantu tutor AI yang **bertanya** alih-alih menjawab. Pengguna merasakan bahwa jawabannya kini bisa ia pertanggungjawabkan. | S-L01, P-L01, S-L02 |
+| **Desire** | Pengguna mencoba sendiri dengan tabel 2×2, lalu dibantu tutor AI yang **bertanya** alih-alih menjawab. Catatan K-L02 memperlihatkan apakah yang perlu diperbaiki ialah pemilihan kelompok atau hitungan. | K-L02, S-L01, P-L01, S-L02 |
 | **Action** | Pengguna mengerjakan post-test dan soal transfer tanpa AI, memeriksa miskonsepsi yang tersisa, lalu membandingkan skornya sendiri. | P-L02, asesmen di bawah; C-L01 sebagai contoh |
 
 ## Urutan artefak
@@ -46,8 +48,8 @@ Kompetensi ini dapat diperiksa teman sebaya melalui lima indikator:
 - [K-L01 — Prinsip belajar efektif menggunakan AI](../topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd)
 - [K-L02 — Metakognisi, belajar aktif, dan uji pemahaman](../topics/01-ai-learning/01-knowledge/01-01-02-k-l02.qmd)
 - [S-L01 — Belajar satu konsep sulit dengan bantuan AI](../topics/01-ai-learning/02-skills/01-02-01-s-l01.qmd)
-- [S-L02 — Membuat latihan, kuis, dan umpan balik formatif](../topics/01-ai-learning/02-skills/01-02-02-s-l02.qmd)
 - [P-L01 — Socratic AI Tutor](../topics/01-ai-learning/03-ai-prompts/01-03-01-p-l01.qmd)
+- [S-L02 — Membuat latihan, kuis, dan umpan balik formatif](../topics/01-ai-learning/02-skills/01-02-02-s-l02.qmd)
 - [P-L02 — Penguji pemahaman dan miskonsepsi](../topics/01-ai-learning/03-ai-prompts/01-03-02-p-l02.qmd)
 - [C-L01 — Mengukur peningkatan pemahaman satu konsep](../topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd)
 
@@ -66,12 +68,25 @@ flowchart LR
 | --- | --- | --- | --- | --- | --- |
 | 1 | **Perceive** | C-L01 (Form pre-test) | Mengerjakan pre-test tanpa AI dan menandai tingkat keyakinan tiap jawaban | Lembar pre-test | 15 menit |
 | 1 | **Understand** | K-L01 | Mempelajari prinsip belajar efektif dengan AI: mencoba sendiri dulu, *retrieval practice*, menjelaskan dengan bahasa sendiri | Jawaban latihan K-L01 | 20 menit |
-| 1 | **Understand** | K-L02 | Mempelajari metakognisi: membedakan "merasa paham" dan "benar-benar paham" | Jawaban latihan K-L02 | 20 menit |
+| 1 | **Understand** | K-L02 | Mencatat penyebut dan keyakinan sebelum membuka kunci (15 menit), lalu mengkritik klaim simulasi (5 menit) | Catatan diagnosis untuk sesi 2 | 20 menit |
 | 2 | **Decide** | S-L01 | Memutuskan titik macet: mencoba soal dengan tabel 2×2 **tanpa AI dulu**, mencatat langkah yang macet | Tabel 2×2 + catatan titik macet | 20 menit |
-| 2 | **Act** | P-L01 | Memakai Socratic AI Tutor hanya pada titik macet. AI bertanya bertahap, peserta yang menghitung | Transkrip sesi tutor + tabel yang diperbaiki | 25 menit |
+| 2 | **Act** | P-L01 | Memakai Socratic AI Tutor hanya pada titik macet. AI bertanya bertahap, peserta yang menghitung | Tabel hasil pemeriksaan dan petunjuk tutor bila dipakai | 25 menit |
 | 2 | **Act** | S-L02 | Mengerjakan latihan formatif dengan umpan balik, lalu menutup catatan dan merekonstruksi tabel sendiri | Jawaban latihan | 15 menit |
 | 3 | **Learn** | P-L02 | Menguji pemahaman dengan penguji miskonsepsi; memverifikasi setiap koreksi AI | Daftar miskonsepsi yang tersisa | 15 menit |
-| 3 | **Learn** | C-L01 (Form post-test) | Mengerjakan post-test dan soal transfer tanpa AI, lalu membandingkan skor dengan pre-test | Lembar post-test + skor | 20 menit |
+| 3 | **Learn** | C-L01 (Form post-test) | Mengerjakan post-test dan soal transfer tanpa AI, lalu membandingkan skor dengan pre-test | Lembar post-test + skor | 25 menit |
+| 3 | **Learn** | K-L02 dan C-L01 | Menjelaskan ulang penyebut kepada teman dan memilih latihan lanjutan | Refleksi dan catatan teman | 10 menit |
+
+### Dari diagnosis ke latihan berikutnya
+
+Pada akhir sesi 1, tulis satu baris per soal K-L02. Gunakan format *syarat → kelompok pembanding → pecahan awal → keyakinan → koreksi dan alasan*. Simpan jawaban awal meskipun salah. Untuk kritik, gunakan klaim simulasi “Peluang cacat jika ditandai selalu sama dengan persentase komponen cacat yang ditandai.” Minta peserta memberi contoh tandingan dari tabel.
+
+| Bukti pada catatan K-L02 | Keputusan pada sesi 2 | Pemeriksaan pada sesi 3 |
+| --- | --- | --- |
+| Memakai 8/10 atau 8/100 untuk kasus ditandai | Di S-L01, arsir semua yang ditandai. Jika macet, minta P-L01 menanyakan kelompok mana yang boleh dipilih. | S1 dan S2 menguji arah serta tabel. Minta peserta menyebut kedua bagian penyebut. |
+| Menganggap hasil tetap saat proporsi awal berubah | Di S-L02, ubah hanya proporsi awal, prediksi arah perubahan lalu susun ulang tabel. | S3 menguji alasan perubahan. S5 menguji penerapan pada konteks baru. |
+| Menerima klaim simulasi atau yakin tinggi meski alasan salah | Bandingkan klaim dengan kedua kolom tabel. Tulis kalimat pengganti dan tandai tanda keliru. | Pakai P-L02 sebelum tes. Pada S4, jelaskan sendiri arah yang tertukar dan kelompok yang terlewat. |
+
+Jika semua alasan sudah tepat, ubah syarat menjadi “tidak ditandai” dan selesaikan mandiri. Gunakan waktu tutor untuk menguji jawaban sendiri jika tidak macet. Tutup catatan sebelum tes. Simpan pembahasan hasil hingga semua jawaban dikumpulkan.
 
 **Versi ringkas untuk sesi uji C-L01 (±40 menit):** S-L01 (tabel 2×2) → P-L01 saat macet → satu latihan, lalu P-L02 untuk memeriksa miskonsepsi.
 
@@ -87,13 +102,15 @@ Peserta mengumpulkan satu paket berisi:
 
 1. Lembar pre-test dan post-test beserta tingkat keyakinan per soal.
 2. Tabel 2×2 versi awal (tanpa AI) dan versi akhir.
-3. Transkrip singkat sesi Socratic AI Tutor, dengan tanda pada bagian saat peserta macet dan petunjuk yang membantu.
-4. Satu kesalahan AI yang ditemukan (bila ada) dan cara peserta memeriksanya.
+3. Catatan diagnosis K-L02 dan satu keputusan yang diambil di sesi 2. Sertakan kutipan anonim petunjuk tutor bila dipakai, atau jelaskan pemeriksaan mandiri.
+4. Klaim AI, koreksi dan bukti dari tabel. Jika tutor tidak membuat kesalahan, gunakan klaim simulasi sesi 1 dan beri label simulasi.
 5. Refleksi singkat (3–5 kalimat): apa yang awalnya salah dipahami dan apa yang berubah.
+
+Teman memeriksa apakah syarat, kedua bagian penyebut dan alasan koreksi dapat ditelusuri dari catatan awal ke tabel akhir. Jika ada yang hilang, kembalikan catatan untuk dilengkapi. Bukti proses ini tidak menambah poin tes.
 
 ### Rubrik
 
-Setiap soal tes bernilai 0–2, total 10. Rincian deskriptor dan kunci jawaban tersedia di [C-L01](../topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd).
+Gunakan Form A lalu B atau B lalu A dari C-L01. Sisihkan 5 dari 25 menit post-test untuk S4. Setiap soal tes bernilai 0–2, total 10. Rincian deskriptor dan kunci jawaban tersedia di [C-L01](../topics/01-ai-learning/04-case-studies/01-04-01-c-l01.qmd).
 
 | Kriteria | 2 – Tercapai | 1 – Sebagian | 0 – Belum |
 | --- | --- | --- | --- |
@@ -105,9 +122,11 @@ Setiap soal tes bernilai 0–2, total 10. Rincian deskriptor dan kunci jawaban t
 
 **Kriteria tercapai:** skor post-test ≥ 8, soal transfer bernilai 2, dan *normalized gain* ≥ 0,5.
 
+Hitung gain per peserta dengan (post − pre)/(10 − pre). Jika pre = 10, laporkan skor dan retensi pada tes akhir secara terpisah karena gain tidak terdefinisi. Skor latihan K-L02 (4 poin) dan uji khusus modul (6 poin, [rancangan #76](https://github.com/azral1962/kipp-triune-academic-commons/pull/76)) tidak digabung dengan skor C-L01.
+
 ### Umpan balik
 
-- **Umpan balik formatif:** diberikan pada latihan S-L02 dan sesi tutor P-L01, bukan pada pre-test atau post-test.
+- **Umpan balik formatif:** diberikan setelah jawaban awal K-L02, pada latihan S-L02 dan sesi tutor P-L01, bukan pada pre-test atau post-test.
 - **Uji penjelasan ulang:** setelah post-test, teman meminta peserta menjelaskan tabel 2×2 tanpa melihat catatan.
 - **Di portal:** umpan balik terhadap artefak alur ini (bagian yang membingungkan, contoh yang kurang) disampaikan melalui Issue atau komentar Pull Request di repositori, dengan menyebut ID artefaknya.
 
@@ -125,7 +144,7 @@ Setiap soal tes bernilai 0–2, total 10. Rincian deskriptor dan kunci jawaban t
 ### Keterbatasan
 
 - Yang sudah diuji baru versi ringkas (±40 menit). Durasi alur lengkap tiga sesi masih berupa estimasi.
-- Artefak K, S, dan P masih berstatus draf (belum di-merge). Langkah di tabel PUDAL perlu dicek lagi setelah isi final tiap artefak disetujui.
+- Artefak K, S, dan P sudah ada di main dan tercatat sebagai draf dalam register. Langkah di tabel PUDAL perlu dicek lagi setelah isi final tiap artefak disetujui.
 - Pada uji, soal deteksi kesalahan AI (indikator 4) paling sulit dan waktunya kurang, sehingga hasil untuk indikator ini belum mencerminkan kemampuan peserta sepenuhnya.
 - Jumlah penguji kecil, sehingga hasil tidak dapat digeneralisasi.
 - Alur ini memakai satu konsep contoh. Untuk konsep lain, instrumen pre/post-test perlu disusun ulang mengikuti pola yang sama.
@@ -160,5 +179,7 @@ Sumber di bawah ini dipakai untuk konsep, rancangan alur, dan pengukuran di Lear
 ## Tim penyusun
 
 Disusun oleh **Rosianna Maria Aviv Silalahi** (Leader Tim 01) dan **Winda Naila Nur Aisyah** (Leader Tim 02), berdasarkan artefak Tim 01 (Farrel, Agastya, Banu, Tirta, Athaillah) dan Tim 02 (Orkhan, Cecilia, Daffa, Virdhi).
+
+**Revisi integrasi K-L02 untuk Muhammad Orkhan (Tim 02).** Kontribusi pada revisi ini meliputi pengantar notasi, pemetaan diagnosis ke latihan, alokasi waktu, tugas integratif dan pemisahan skor. Codex membantu menyusun revisi berdasarkan data C-L01. Peninjauan penulis dan uji tiga sesi masih diperlukan.
 
 **Catatan penggunaan AI:** Claude (Anthropic) dipakai untuk membantu menyusun struktur alur, tabel PUDAL, dan rubrik, serta memperbarui bagian bukti penggunaan dengan hasil sesi uji C-L01. Daftar sumber disusun dari referensi terverifikasi di K-L01, K-L02, S-L01, dan C-L01, bukan dari ingatan AI. Konsep, urutan artefak, data uji, dan keputusan akhir berasal dari tim. Diperiksa oleh Rosianna pada 7 Desember 2026: angka hasil dicocokkan dengan tabel data di C-L01, tautan dicek, dan bagian keterbatasan diperbarui sesuai hasil sesi uji.
